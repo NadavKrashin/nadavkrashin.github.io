@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FitMe privacy policy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav><a href="index.html">FitMe</a><a href="support.html">Help</a><a href="privacy.html">Privacy</a></nav>
+  <h1>Privacy policy</h1>
+  <p class="muted">FitMe (FitForMe on the App Store), by Nadav Krashin. Last updated December 22, 2026.</p>
+
+  <p>FitMe keeps your closet on your iPhone. There are no accounts, no ads and no tracking, and nothing is sold.
+    This page lists exactly what leaves your iPhone, where it goes and why.</p>
+
+  <h2>What stays on your iPhone</h2>
+  <p>Your clothes and their photos, outfits you save, trips, what you wore, and what FitMe learns from your
+    reactions are stored only on your iPhone, and in its iCloud or computer backups if you make them. Deleting the
+    app deletes them. Calendar event titles are read on the iPhone to suggest what to dress for and never leave it.</p>
+  <p>A photo of you in an outfit, if you keep one with what you wore, is stored the same way and is never sent to
+    Claude or anywhere else. Your conversation with the stylist chat, with the photos you attached in it, is also
+    kept on your iPhone; starting a new chat deletes it.</p>
+
+  <h2>Claude, by Anthropic (unless you turn AI off)</h2>
+  <p>Before anything is sent, FitMe shows you what it sends to Claude, Anthropic's AI, and you choose to continue
+    with AI or without it. You can turn it off anytime in Settings, under AI and privacy (in version 1.0: under
+    AI). When it's on:</p>
+  <ul>
+    <li>Photos of clothes you add, and the product page you choose with Find online, are sent to name each piece and
+      tag its colors, fit and fabric. So is a photo you take with Check before you buy, even if you don't buy the
+      piece. A photo you add of a piece's back is sent too, cut out from its background, to read the back's
+      pattern.</li>
+    <li>When you ask the stylist or check a bag, text descriptions of your clothes, the occasion and the weather are
+      sent. No photos.</li>
+    <li>The stylist chat has its own switch in the same place. When it's on, what you write, the
+      stylist's earlier answers, text descriptions of your clothes, the taste you set and today's weather are sent
+      with each message. Photos you attach in the chat, up to four with one message, are sent with that message, not with
+      later ones (trying a failed message again sends every photo attached to it again); they may show you.</li>
+  </ul>
+  <p>These requests pass through FitMe's server on Cloudflare, which forwards them to Anthropic and doesn't keep
+    their content. Anthropic handles them under its commercial terms and
+    <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>.</p>
+
+  <h2>Studio photos, by Google (unless you turn them off)</h2>
+  <p>FitMe redraws each piece you add as a clean studio photo with Gemini, Google's AI. It's explained on the same
+    screen as Claude, before anything is sent, and has its own switch in Settings, under AI and privacy; it works
+    only while AI is on. When it's on, the photo of each piece you
+    add is sent, cut out or cropped close around the piece, with the piece's name and kind, to draw it again on a
+    plain background. The rest of the photo isn't sent. When the piece is cropped, not cut out (you're wearing it, or
+    it lies on something), the crop can show what's right around it, such as part of the person wearing it. Your
+    iPhone looks for a face in a crop first, and a crop with a face in it isn't sent; the check can miss a very small
+    or turned-away face. To check that the studio photo shows the same piece, the same
+    part of your photo and the studio photo are also sent to Claude, Anthropic's AI, under the Anthropic terms above.
+    A new piece's photo is sent when you add it (pieces still waiting in your inbox, when you turn studio photos on).
+    It is sent again if you tap Make a studio photo on that piece. FitMe also sends it again by itself to ask for a
+    studio photo that didn't arrive, for example because the app was closed or the connection dropped: if FitMe's
+    server already has that studio photo, it answers with it and your photo goes no further; otherwise the photo is
+    sent to Google again. Photos you check before you buy, and pieces added
+    before studio photos existed, are never sent. Without it, FitMe cleans up your photos on your iPhone only.</p>
+  <p>These requests pass through FitMe's server on Cloudflare, which forwards them to Google and asks Google not to
+    store them. Google handles them under the
+    <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>. The server doesn't keep your photo.</p>
+  <p>The server keeps a finished studio photo in one case only: when your iPhone doesn't confirm that it arrived, for
+    example because the app was closed or the connection dropped while it was being made. Then the studio photo and
+    the result of its check are held on Cloudflare for up to 24 hours, so your iPhone can fetch it without it being
+    made, and counted, a second time. It is deleted when your iPhone confirms it has it, and otherwise by itself
+    after 24 hours. Your own photo is never held.</p>
+  <p>For each studio photo, FitMe's server keeps a short technical record for up to 7 days, so that failures can be
+    found and fixed: when it was asked for, the kind of piece (such as "top"), the background and neckline asked for,
+    whether the piece had a name, how long each step took, and whether the check passed or which kind of difference
+    it found. The record doesn't hold the photo, the studio photo, the piece's name or the key that identifies your
+    copy of the app.</p>
+
+  <h2>Try-on, by Google (only if you turn it on)</h2>
+  <p>Try-on shows you wearing an outfit from your closet. It's off until you allow it on its own screen, and it works
+    only while AI is on. You can turn it off anytime in Settings, under AI and privacy. It's for adults 18 and over,
+    with a photo of yourself only.</p>
+  <p>You take or choose one photo of yourself for it. Your iPhone checks it (that it shows one person, and a face)
+    and keeps it, outside the iPhone's backups, until you delete or replace it in Settings, under AI and privacy.
+    Deleting or replacing it also deletes the try-on pictures made from it.</p>
+  <p>Only when you ask to see an outfit on you, your photo, face and body included, and the photos of the outfit's
+    pieces are sent through FitMe's server to Gemini, Google's AI, which draws the picture. The picture, your photo
+    and the pieces' photos are then sent to Claude, Anthropic's AI, which checks that it's you, wearing those pieces.
+    A picture that fails the check isn't shown. The last picture for each outfit is kept on your iPhone the same way
+    as your photo.</p>
+  <p>FitMe's server asks Google not to store these requests and doesn't keep your photo. Google keeps requests and
+    pictures for up to 55 days to detect abuse; its authorized staff may review flagged ones, and it trains nothing
+    on them but its abuse checks (<a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>). Anthropic
+    deletes them within 30 days, keeps them longer only if they're flagged for misuse, and doesn't train its AI on
+    them.</p>
+  <p>As with studio photos, the server holds a finished picture for up to 24 hours only when your iPhone doesn't
+    confirm it arrived, so it isn't made, and counted, a second time; it's deleted when your iPhone confirms it has
+    it. For each try-on, the server keeps a short technical record for up to 7 days, so that failures can be found
+    and fixed: when it was asked for, how many pieces and of which kinds (such as "top"), how long each step took,
+    and whether the check passed or which kind of difference it found. The record holds no photo or picture, and not
+    the key that identifies your copy of the app.</p>
+  <p>Deleting your photo can't reach the copies Google and Anthropic keep for the times above, or a picture the
+    server holds until it expires.</p>
+
+  <h2>Usage counts and app verification</h2>
+  <p>To give each iPhone its monthly AI allowance (studio photos and try-ons included), FitMe's server stores a random key that identifies this copy of
+    the app (created with Apple's App Attest), how many requests it made this month and the last day it made one.
+    It contains nothing about you and isn't linked to your name, Apple ID or any other data. The server also keeps
+    daily totals across all iPhones together, for up to 90 days: how many iPhones used the AI features, how many
+    requests each feature answered, and how much AI use that took. Nothing in the totals identifies an iPhone. For up to 7 days it also keeps, for each studio
+    photo or try-on asked for, a random number your iPhone made for that request and a fingerprint of the request (not the
+    photo), so that asking again for the same studio photo or try-on doesn't make it twice.</p>
+  <p><strong>Counts</strong> (in the FitMe beta for now). If you allow AI and counts, the app tells FitMe's server once
+    when you finish setting up and once when it first shows you an outfit. The request is signed with your install's
+    key, as every AI request is, so the server knows it comes from the app; it adds the step to a daily total and
+    keeps nothing that says which phone sent it. You can turn counts off in Settings.</p>
+
+  <h2>Weather</h2>
+  <p>Your approximate location, rounded to about 1 km, is sent to <a href="https://open-meteo.com">Open-Meteo</a>
+    to get today's weather. For trips, the cities you enter are sent to Open-Meteo for forecasts.</p>
+
+  <h2>Find online</h2>
+  <p>Find online opens a web browser inside FitMe. The search uses DuckDuckGo with the words you type, and the shop
+    sites you visit see your visit as in any browser.</p>
+
+  <h2>Camera, photos and calendar</h2>
+  <p>FitMe uses only the photos you take or choose, and reads your calendar only after you allow it. You can change
+    these permissions anytime in the iPhone's Settings.</p>
+
+  <h2>Children</h2>
+  <p>FitMe is for adults 18 and over.</p>
+
+  <h2>Changes and contact</h2>
+  <p>If this policy changes, the date above changes with it. Questions:
+    email <a href="mailto:nadav@lakarma.com">nadav@lakarma.com</a>.</p>
+</main>
+</body>
+</html>
